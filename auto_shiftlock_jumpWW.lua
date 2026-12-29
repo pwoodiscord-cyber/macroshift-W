@@ -14,7 +14,7 @@ end
 local enabled = true
 local locked = false
 local forwardEnabled = true -- toque no W junto com o pulo
-local W_TIME = 0.3 -- segundos com o W apertado (maior = anda mais)
+local W_TIME = 0.8 -- segundos com o W apertado (maior = anda mais)
 local tapping = false
 local jumped = false -- só um toque por pulo
 local connections = {}
